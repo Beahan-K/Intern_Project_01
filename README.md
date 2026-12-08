@@ -1,2 +1,2 @@
 # Intern_Project_01
-s
+Student Database MAnagement System
